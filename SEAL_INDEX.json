@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e437r-lineage-retraction-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e437r-lineage-retraction-2026-11-27/",
+   "decision_id": "fd_808f0f7c382a464f829a26f7",
+   "ip_flagged": 0,
+   "merkle_root": "158afbba3522acd8f97b76139fb57980a078b5e38fafc004d9310718d7a6ae6b",
+   "seal_label": "OMEGA-000000619",
+   "seal_number": 619,
+   "sealed_at": "2026-11-27T18:58:08Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e437r_offline.py: exit 0 \u00b7 VALID LINEAGE_RETRACTION_AND_REBUILD_SUPPORTED"
+  }
+ }
+}
